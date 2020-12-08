@@ -10,7 +10,8 @@ Nous venons enfin à la partie filtre. Celle-ci se trouve dans le fichier « tes
 <p>La dernière étape pour avoir la vidéo convoitée est d’intégrer les marqueurs sur les images. Elle se trouve dans le fichier « add_marker.m ». Il suffit de montrer l’image par un « imshow » puis de mettre en attente cette commande grâce à hold on afin d’apporter des modifications sur cette dernière. Un plot a tout ce qu’il faut pour ajouter ce marqueur. Nous pouvons ensuite enregister ces images dans une variable 4d et puis utiliser les commandes writevideo et videowrite. Il faut aussi définir le ratio de frame par seconde car par défaut, il est plus élevé que le ratio de la vidéo de base.</p>
 <p>heatmap</p>
 <li>Pistes d’amélioration</li>
-<li>Conclusions personnelles<li><ol>
+<li>Conclusions personnelles<li>
+<ol>
 <li>Celia</li>
 <li>Allan</li>
 <li>Florent</li>
