@@ -1,7 +1,7 @@
-Rapport : traitement des signaux
-Point of regard
+## Point of regard
+#### Le projet
+Dans le cadre de notre étude 
 <ol>
-<li>Le Projet</li>
 <li>Explication du code</li>
 <p>Nous avons décidé de diviser le projet en plusieurs fichiers afin de délimiter clairement les grandes parties du projet : extraction des données du fichier texte, extraction des frames de la vidéo, application d’un filtre sur les données, ajout du marqueur sur les frames et enfin création de la vidéo sur base des nouveaux frames.</p>
 <p>Nous commençons donc par exécuter le fichier « text_extrait.m ». Ce fichier va tout d’abord ouvrir le fichier texte et enregistrer individuellement, la première ligne qui contient le titre des colonnes et la troisième ligne, qui contient le début des données qui nous intéressent. Le but de ce fichier est d’extraire toutes les données du tableau. Pour cela, nous utiliserons la commande textscan. Cette commande demande le format exact du tableau (sous la forme d’une string qui représente chaque colonne par un %s ou %f selon le type de donnée stockées dans la colonne). Ayant un grand nombre de colonne, nous avons opté pour une technique qui nous évitait le travail fastidieux qu’aurait été la retranscription tel quel les colonnes (wallou on va réécrire tout ça). Pour cela nous allons transformer chaque donnée de la troisième ligne par des 0 et des 1. Ensuite, grâce à « fmt », nous pouvons créer la string en précisant que 0 est une string et 1 est un float ( A VERIFIER SUR MATLAB). Enfin, il ne nous reste plus qu’à récupérer les colonnes nécessaires en utilisant la commande « find » qui nous donnera l’index des colonnes convoitées.</p>
