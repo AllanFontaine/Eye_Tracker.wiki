@@ -1,20 +1,27 @@
 ## Point of regard
+
 #### Le projet
+
 Il nous a été demandé de réaliser un projet dans le cadre du cours de Traitement des signaux et données. Ce projet consiste en l'incrustation d'un marqueur sur une vidéo. Ce marqueur représente le point d'attention d'une personne préalablement enregistré et dont les données se trouvent dans un fichier texte appelé "[Test You Awareness eyes data.txt](https://github.com/AllanFontaine/Eye_Tracker/blob/main/projet/Test%20Your%20Awareness%20eyes%20data.txt)". Notre objectif est dans l'absolu de rendre l'incrustation du point la plus fidèle possible tout en lissant les possibles saccades dû au mouvement parfois erratique de l'oeil. Il nous a été demandé en parrallèle de cela, de mettre en avant les points ou l'oeil se retrouvait le plus souvent présent, par le biais par exemple d'une Heatmap.
 Nous avions la liberté de choix quant à la façon de faire.
+
 #### Outils utilisés
+
 Pour la réalisation de ce projet nous avons utilisé plusieurs outils pour nous coordonner ainsi que pour réaliser le projet en tant que tel. 
 - Pour la communication au sein de l'équipe nous avons utilisé principalement deux outils : __messenger & discord__.
   - __Messenger__ pour communiquer rapidement en cas de question ou pour planifier des réunions discord si le besoin s'en faisait ressentir.
   - __Discord__ pour pouvoir discuter de l'avancée du projet, confronter nos recherches de solutions et en tiré la ou les meilleures. Mais nous avons aussi utilisé discord comme outil collaboratif pour pouvoir travaillé ensemble de manière efficace via partage d'écran notamment.Cela nous a permis d'être plus efficace et de permettre une meilleure entraide entre les membres du groupe.
 - Pour ce qui est du logiciel utilisé pour la réalisation du cas pratique en tant que tel nous avons décidé d'utiliser __matlab__, étant donné que c'est un logiciel que nous apprenons via nos cours pratique. Il nous a donc semblé logique et plus pratique d'utiliser ce dernier pour résoudre le cas pratique nous ayant été donné.
+
 #### Fil rouge et raisonnement
+
 Au tout départ, le projet nous apparaissait vraiment flou et nous étions perdu dans la compréhension de ce qu'il fallait faire. Une fois compris ce qu'il nous était demandé, nous avons commencé à nous attaquer au projet par l'isolation des données qui nous intéressait dans le fichier "Test Your Awareness eyes data.txt". Le fichier contenait beaucoup de données dont seulement 5 colonnes nous intéressaient : _time, l-por-x, l-por-y, r-por-x, r-por-y_.<br>Nous avons donc créé un programme permettant de récupérer ces infos pour pouvoir nous en servir par après.
 En parrallèle nous travaillions sur un programme permettant de découper la vidéo en frames et sur un autre pour remettre ces frames en vidéo.
 Une fois récupérer les infos nécessaires nous avons testé plusieurs manières d'ajouter un marqueur sur une image et une fois cela fait nous avons fait la même pour toutes les images de la vidéo.
 La dernière étape consistait dans la détermination et l'utilisation d'un filtre, utilisé pour rendre le déplacement du marqueur moins erratique tout en recherchant en parrallèle un moyen de faire une heatmap de l'emplacement du marqueur sur toute la durée de la vidéo. Nous nous sommes séparé en deux équipe pour cette dernière étape.<br>Tout au long du projet nous nous sommes heurté à des difficultés de compréhension des informations trouvé sur le web étant donné que c'est nos premiers pas avec Matlab et dans le traitement de signal. Nous avons travaillé majoritairement tous ensemble mais nous nous séparions parfois en deux groupes pour travailler sur certains aspects du projet.
 
 #### Explication du code
+
 Nous avons décidé de diviser le projet en plusieurs fichiers afin de délimiter clairement les grandes parties du projet : 
 - Extraction des données du fichier texte
 - Extraction des frames de la vidéo 
@@ -48,7 +55,9 @@ _Heatmap_
 
 #### Pistes d’amélioration
 
-
+Nous avons envisagé plusieurs améliorations pour notre projet sur plusieurs aspects différents:
+- __Les filtres :__  Pour le ou les filtres utilisé, nous avons remarqués qu'il en existait beaucoup de différent et nous n'avons pas eu l'occasion de tous les testés. Il est donc possible que nous soyons passé à côté d'un filtre plus efficace dans notre cas. Outre cela, nous avons essayé de rester fidèle au signal d'origine qui possède quelques points qui se retouvent en 0:0. Ne sachant pas si ces derniers devaient être considérés comme des anomalies ou comme des vrais points, nous les avons laissé car ceux-ci ne nous dérangeait pas plus que ca. Nous pouvons du coup amélioré encore la qualité du signal en faisant fi des points qui semblent incohérents avec le reste des points.
+- __HeatMap :__  Pour la heatmap, nous avions envisagé de faire une heatmap progressive où l'on voyait au fur et à mesure apparaître la heatmap montrant la densité de passage du marqueur sur la vidéo mais cela aurait prit trop de temps et nous avons donc opté pour la solution actuelle et qui est un histogramme représentant la heatmap à son état final.
 
 #### Conclusions
 
@@ -56,7 +65,7 @@ Nous sommes dans l'ensemble très satisfait de la réalisation de notre projet. 
 
 
 - Celia Hassaine
-- Allan Fontaine : Je suis très content du travail effectué par mon groupe et j'ai vraiment apprécié travailler sur ce projet malgré sa difficulté d'appréhension aux premiers abords. Je me suis découvert un intérêt certain pour ce genre de projet et l'analyse de signaux, malgré le fait que je ne suis pas très bon en math. J'apprécie vraiment le fait que le projet soit quelque chose de concret et qu'on puisse mettre en pratique ce qu'on a vu en cours, tout du moins partiellement. J'ai rencontré pas mal de difficulté pour réussir avec mes camarades à faire la heatmap car nous tombions souvent sur des tutoriels peu fournit en explication. J'ai trouvé la documentation de la communauté matlab pas suffisamment accessible à des novices et j'ai eu du mal à comprendre ce qui était fait la plupart du temps. Le choix des filtres ne fut pas simple non plus, nous en avons testé plusieurs avant d'en trouver un convaincant.
+- __Allan Fontaine :__ Je suis très content du travail effectué par mon groupe et j'ai vraiment apprécié travailler sur ce projet malgré sa difficulté d'appréhension aux premiers abords. Je me suis découvert un intérêt certain pour ce genre de projet et l'analyse de signaux, malgré le fait que je ne suis pas très bon en math. J'apprécie vraiment le fait que le projet soit quelque chose de concret et qu'on puisse mettre en pratique ce qu'on a vu en cours, tout du moins partiellement. J'ai rencontré pas mal de difficulté pour réussir avec mes camarades à faire la heatmap car nous tombions souvent sur des tutoriels peu fournit en explication. J'ai trouvé la documentation de la communauté matlab pas suffisamment accessible à des novices et j'ai eu du mal à comprendre ce qui était fait la plupart du temps. Le choix des filtres ne fut pas simple non plus, nous en avons testé plusieurs avant d'en trouver un convaincant.
 - Florent Theys
 - Kévin Vandenede
 - Emmanuel Foureau
