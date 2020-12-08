@@ -1,3 +1,3 @@
 Bienvenue sur le wiki de notre projet de 3ème année de Bachelier : Eye_Tracker.
 
-Le projet consiste en l'ajout d'un marqueur sur une vidéo. Ce marqueur représente l'endroit où à regarder une personne lors d'une expérience. Les données de la position du regard nous sont données ainsi que plusieurs autres et notre but est d'isoler les informations utiles pour notre projet et d'afficher le marqueur sur la vidéo. Il nous a été demandé en supplément pour ce projet de faire une heatmap de la position du marqueur.
+Le projet consiste en l'ajout d'un marqueur sur une vidéo. Ce marqueur représente l'endroit où a regardé une personne lors d'une expérience. Les données de la position du regard nous sont données ainsi que plusieurs autres et notre but est d'isoler les informations utiles pour notre projet et d'afficher le marqueur sur la vidéo. Il nous a été demandé en supplément pour ce projet de faire une heatmap de la position du marqueur.
